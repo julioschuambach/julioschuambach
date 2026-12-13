@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="424" viewBox="0 0 720 424" font-family="'JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace" font-size="15">
+<defs><clipPath id="c0"><rect x="44" y="54" height="24" width="0"><animate attributeName="width" from="0" to="61.199999999999996" begin="0.65s" dur="0.42s" fill="freeze"/></rect></clipPath>
+<clipPath id="c1"><rect x="44" y="114" height="24" width="0"><animate attributeName="width" from="0" to="116.39999999999999" begin="1.92s" dur="0.84s" fill="freeze"/></rect></clipPath>
+<clipPath id="c2"><rect x="44" y="174" height="24" width="0"><animate attributeName="width" from="0" to="88.8" begin="3.61s" dur="0.63s" fill="freeze"/></rect></clipPath>
+<clipPath id="c3"><rect x="44" y="234" height="24" width="0"><animate attributeName="width" from="0" to="134.79999999999998" begin="5.09s" dur="0.98s" fill="freeze"/></rect></clipPath>
+<clipPath id="c4"><rect x="44" y="294" height="24" width="0"><animate attributeName="width" from="0" to="144" begin="6.92s" dur="1.05s" fill="freeze"/></rect></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="719" height="423" rx="12" fill="#0b0f0c" stroke="#1f2a21"/>
+<path d="M12.5 0.5h695a12 12 0 0 1 12 12v23.5h-719v-23.5a12 12 0 0 1 12-12z" fill="#141a15"/>
+<line x1="0.5" y1="36" x2="719.5" y2="36" stroke="#1f2a21"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+<text x="360" y="23" text-anchor="middle" fill="#6e7f71" font-size="13">@julioschuambach</text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="0.40s" fill="freeze"/>
+  <text x="24" y="72" fill="#3fb950" font-weight="700">❯</text>
+  <text x="46" y="72" fill="#e6edf3" clip-path="url(#c0)">whoami</text></g>
+<text x="24" y="98" opacity="0" xml:space="preserve"><set attributeName="opacity" to="1" begin="1.32s" fill="freeze"/><tspan fill="#e6edf3" font-weight="700">Júlio Schuambach</tspan></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="1.67s" fill="freeze"/>
+  <text x="24" y="132" fill="#3fb950" font-weight="700">❯</text>
+  <text x="46" y="132" fill="#e6edf3" clip-path="url(#c1)">cat role.txt</text></g>
+<text x="24" y="158" opacity="0" xml:space="preserve"><set attributeName="opacity" to="1" begin="3.01s" fill="freeze"/><tspan fill="#7ee787">Game Developer · Software Engineer</tspan></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="3.36s" fill="freeze"/>
+  <text x="24" y="192" fill="#3fb950" font-weight="700">❯</text>
+  <text x="46" y="192" fill="#e6edf3" clip-path="url(#c2)">ls stack/</text></g>
+<text x="24" y="218" opacity="0" xml:space="preserve"><set attributeName="opacity" to="1" begin="4.49s" fill="freeze"/><tspan fill="#e6edf3">Unity</tspan><tspan fill="#7ee787">   C#</tspan></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="4.84s" fill="freeze"/>
+  <text x="24" y="252" fill="#3fb950" font-weight="700">❯</text>
+  <text x="46" y="252" fill="#e6edf3" clip-path="url(#c3)">echo $LOCATION</text></g>
+<text x="24" y="278" opacity="0" xml:space="preserve"><set attributeName="opacity" to="1" begin="6.32s" fill="freeze"/><tspan fill="#6e7f71">Santa Catarina, Brazil</tspan></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="6.67s" fill="freeze"/>
+  <text x="24" y="312" fill="#3fb950" font-weight="700">❯</text>
+  <text x="46" y="312" fill="#e6edf3" clip-path="url(#c4)">cat contact.txt</text></g>
+<text x="24" y="338" opacity="0" xml:space="preserve"><set attributeName="opacity" to="1" begin="8.22s" fill="freeze"/><tspan fill="#6e7f71">email     </tspan><tspan fill="#7ee787">julioschuambach.dev@gmail.com</tspan></text>
+<text x="24" y="360" opacity="0" xml:space="preserve"><set attributeName="opacity" to="1" begin="8.34s" fill="freeze"/><tspan fill="#6e7f71">linkedin  </tspan><tspan fill="#7ee787">linkedin.com/in/julioschuambach</tspan></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="8.57s" fill="freeze"/>
+<text x="24" y="394" fill="#3fb950" font-weight="700">❯</text>
+<rect x="46" y="379" width="9" height="19" fill="#3fb950"><animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite"/></rect></g>
+</svg>
